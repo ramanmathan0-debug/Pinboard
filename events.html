@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Events | NIET Digital Notice Board</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="images/niet-logo.svg" alt="NIET Greater Noida logo" width="120" height="60">
+    <h1>NIET Digital Notice Board</h1>
+  </header>
+
+  <nav aria-label="Main menu">
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="menuList">&#9776; Menu</button>
+    <ul id="menuList">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="notices.html">All Notices</a></li>
+      <li><a href="events.html" class="active">College Events</a></li>
+      <li><a href="about.html">About Project</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="events">
+    <section id="calendar">
+      <h2>Exam and Holiday Calendar</h2>
+      <table>
+        <caption>Important dates (demo data)</caption>
+        <thead>
+          <tr><th scope="col">Date</th><th scope="col">Event</th><th scope="col">Type</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>28 Oct 2026</td><td>PBL Progress Report I</td><td>Academic</td></tr>
+          <tr><td>Nov 2026 (TBA)</td><td>Mid-semester exams</td><td>Examination</td></tr>
+          <tr><td>Dec 2026 (TBA)</td><td>Winter break</td><td>Holiday</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section id="gallery">
+      <h2>Event Gallery</h2>
+      <figure>
+        <img src="images/techfest.svg" alt="Students at the technical fest" width="300" height="200">
+        <figcaption>Technical Fest</figcaption>
+      </figure>
+      <figure>
+        <img src="images/freshers.svg" alt="Freshers' welcome programme" width="300" height="200">
+        <figcaption>Freshers' Welcome</figcaption>
+      </figure>
+    </section>
+    <section id="video">
+      <h2>Event Highlights</h2>
+      <video controls width="480">
+        <source src="media/highlights.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 NIET Greater Noida | Group 15</p>
+    <p class="footer-nav"><a href="index.html">Home</a> | <a href="notices.html">All Notices</a> | <a href="events.html">College Events</a> | <a href="about.html">About Project</a> | <a href="contact.html">Contact</a></p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

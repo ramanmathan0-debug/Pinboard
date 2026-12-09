@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | NIET Digital Notice Board</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="images/niet-logo.svg" alt="NIET Greater Noida logo" width="120" height="60">
+    <h1>NIET Digital Notice Board</h1>
+  </header>
+
+  <nav aria-label="Main menu">
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="menuList">&#9776; Menu</button>
+    <ul id="menuList">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="notices.html">All Notices</a></li>
+      <li><a href="events.html">College Events</a></li>
+      <li><a href="about.html">About Project</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="contact">
+    <section>
+      <h2>Contact Us</h2>
+      <address>
+        NIET Greater Noida, Knowledge Park II<br>
+        Email: <a href="mailto:noticeboard@example.com">noticeboard@example.com</a><br>
+        Phone: <a href="tel:+910000000000">+91 00000 00000</a>
+      </address>
+    </section>
+    <section>
+      <form action="#" method="post" id="contactForm" novalidate>
+        <fieldset>
+          <legend>Send Us a Query</legend>
+          <p>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+            <span class="error" id="nameError"></span>
+          </p>
+          <p>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <span class="error" id="emailError"></span>
+          </p>
+          <p>
+            <label for="topic">Topic:</label>
+            <select id="topic" name="topic">
+              <option value="academic">Academic</option>
+              <option value="exam">Examination</option>
+              <option value="events">Events</option>
+            </select>
+          </p>
+          <p>
+            <label for="msg">Message:</label>
+            <textarea id="msg" name="msg" rows="4" cols="40" required></textarea>
+            <span class="error" id="msgError"></span>
+          </p>
+          <button class="btn" type="submit">Submit</button>
+          <button class="btn" type="reset">Clear</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 NIET Greater Noida | Group 15</p>
+    <p class="footer-nav"><a href="index.html">Home</a> | <a href="notices.html">All Notices</a> | <a href="events.html">College Events</a> | <a href="about.html">About Project</a> | <a href="contact.html">Contact</a></p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
